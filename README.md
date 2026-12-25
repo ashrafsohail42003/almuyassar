@@ -1,6 +1,3 @@
-# الميسّر في فقه الكتاب والسنة
+# كتاب الصيام
 
-سهيل أحمد رمضان الكحلوت
-
-- [الصفحة الرئيسية](https://ashrafsohail42003.github.io/almuyassar/)
-- [كتاب الصيام](https://ashrafsohail42003.github.io/almuyassar/siyam/)
+انتقل إلى: https://almuyassar.github.io/siyam/
